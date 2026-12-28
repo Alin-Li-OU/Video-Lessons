@@ -1,0 +1,164 @@
+# film | question | right answer | wrong | wrong    (the page mixes the order). Second line: the same in Arabic.
+69|What does "Alin Li" mean in Arabic?|Make it soft for me|Hard as iron|Open the door
+|ما معنى «ألِنْ لي»؟|اجعله لينًا لي|صلب كالحديد|افتح الباب
+70|The AI explained a line of code. What did Adam do next?|He tested it himself|He believed it at once|He deleted the project
+|شرح الذكاء الاصطناعي سطرًا من الكود. ماذا فعل آدم بعد ذلك؟|جرّبه بنفسه|صدّقه فورًا|حذف المشروع
+11|"Permission denied." Why did the page not start on day six?|The file was not allowed to run|The computer was broken|The internet was off
+|«Permission denied». لماذا لم تعمل الصفحة في اليوم السادس؟|لم يكن مسموحًا للملف أن يعمل|كان الحاسوب معطّلًا|كان الإنترنت مقطوعًا
+32|Something does not work. What does she say?|Let me look|I cannot do it|Somebody else must do it
+|شيء لا يعمل. ماذا تقول؟|دعوني أنظر|لا أستطيع|ليفعلها شخص آخر
+01|Why could Sara repair the second game, but not the first?|Its code is open, so she can read it|It is a newer game|It has fewer doors
+|لماذا استطاعت سارة إصلاح اللعبة الثانية لا الأولى؟|لأن كودها مفتوح وتستطيع قراءته|لأنها لعبة أحدث|لأن أبوابها أقل
+33|What may you do with an open source program?|Read it, change it and share it|Only look at it|Only buy it
+|ماذا يمكنك أن تفعل ببرنامج مفتوح المصدر؟|أن تقرأه وتغيّره وتشاركه|أن تنظر إليه فقط|أن تشتريه فقط
+15|Sara gives her program away. What does she have afterwards?|She still has it, and others make it better|Nothing|Only half of it
+|أهدت سارة برنامجها للجميع. ماذا بقي معها؟|ما زال معها، والآخرون يحسّنونه|لا شيء|نصفه فقط
+02|Why did Adam never notice Linux?|It works below the picture he sees|It is only on Mars|It is switched off
+|لماذا لم ينتبه آدم إلى لينُكس؟|لأنه يعمل خلف الصورة التي يراها|لأنه على المريخ فقط|لأنه مطفأ
+03|What does this line do?  mv *.mp3 music|Moves all the songs into the folder music|Deletes all the songs|Plays all the songs
+|ماذا يفعل هذا السطر؟  mv *.mp3 music|ينقل كل الأغاني إلى المجلد music|يحذف كل الأغاني|يشغّل كل الأغاني
+08|When is a good moment for a snapshot in Git?|Each time something works|Only at the very end|Only after everything breaks
+|متى يكون الوقت مناسبًا لأخذ لقطة في Git؟|كلما نجح شيء|في النهاية فقط|بعد أن يفسد كل شيء فقط
+14|What must be safe before you install a new system?|Your old photos and files|The mouse|The box of the laptop
+|ما الذي يجب حفظه قبل تثبيت نظام جديد؟|صورك وملفاتك القديمة|الفأرة|علبة الحاسوب
+67|How can you try Linux without deleting anything?|Start it from a USB stick|Break the old disk|Buy a new screen
+|كيف تجرّب لينُكس دون أن تحذف شيئًا؟|تشغّله من ذاكرة USB|تكسر القرص القديم|تشتري شاشة جديدة
+19|Who may draw on OpenStreetMap?|Everybody|Only drivers|Only one company
+|من يستطيع أن يرسم على خريطة OpenStreetMap؟|الجميع|السائقون فقط|شركة واحدة فقط
+108|What was Adam's first contribution?|He repaired one word|He wrote a whole program|He paid money
+109|What does a maintainer do?|Takes care of a project|Wins every game|Closes the code
+|ماذا يفعل المسؤول عن مشروع مفتوح (maintainer)؟|يعتني بالمشروع|يفوز في كل لعبة|يغلق الكود
+23|The AI said Sydney is the capital of Australia. Why?|It guessed what sounds right|It wanted to lie|It looked in an atlas
+|قال الذكاء الاصطناعي إن سيدني عاصمة أستراليا. لماذا؟|خمّن ما يبدو صحيحًا|أراد أن يكذب|نظر في الأطلس
+17|What does  rm -r photos  do?|Removes the folder and everything in it|Shows the photos|Makes a copy of the photos
+|ماذا يفعل  rm -r photos ؟|يحذف المجلد وكل ما فيه|يعرض الصور|ينسخ الصور
+21|What is an algorithm?|A list of exact steps|A kind of robot|A cup of tea
+|ما هي الخوارزمية؟|قائمة خطوات دقيقة|نوع من الروبوتات|كوب شاي
+65|Which help from an AI lets you learn?|Hints, so that you think yourself|The finished answer|No question at all
+|أي مساعدة من الذكاء الاصطناعي تجعلك تتعلم؟|التلميحات، لأنك تفكر بنفسك|الجواب الجاهز|ألا تسأل أبدًا
+77|Why did the AI say "wolf"?|It had learned the snow, not the wolf|The dog was a wolf|The photo was too small
+|لماذا قال الذكاء الاصطناعي «ذئب»؟|لأنه تعلّم الثلج لا الذئب|لأن الكلب كان ذئبًا|لأن الصورة صغيرة
+78|Why was Lina not on the list?|The AI learned from old teams with only boys|She was too slow|She was ill
+|لماذا لم تكن لينا في القائمة؟|لأن الذكاء الاصطناعي تعلّم من فرق قديمة فيها أولاد فقط|لأنها بطيئة|لأنها مريضة
+83|How does Adam make his AI helper safer?|It gets fewer keys, and it must ask first|It gets his password|It works faster
+|كيف يجعل آدم مساعده الذكي أكثر أمانًا؟|يعطيه صلاحيات أقل، وعليه أن يسأل أولًا|يعطيه كلمة السر|يجعله أسرع
+80|What is good about an AI on your own computer?|Your words stay with you|It knows more than the big ones|It never makes mistakes
+|ما الجيد في ذكاء اصطناعي على حاسوبك؟|كلماتك تبقى عندك|يعرف أكثر من النماذج الكبيرة|لا يخطئ أبدًا
+29|What does a quantum computer do with the right answer?|It makes its wave grow|It hides it|It prints it a thousand times
+|ماذا يفعل الحاسوب الكمّي بالجواب الصحيح؟|يجعل موجته تكبر|يخفيه|يطبعه ألف مرة
+75|Can you send a message with entangled coins alone?|No, each one alone shows only chance|Yes, faster than light|Yes, but only at night
+|هل ترسل رسالة بالقطع المتشابكة وحدها؟|لا، فكل واحدة وحدها تُظهر الصدفة فقط|نعم، أسرع من الضوء|نعم، لكن ليلًا فقط
+76|What is error correction?|Many shaky bits work as one calm bit|A colder fridge|Counting faster
+|ما هو تصحيح الأخطاء؟|بتّات كثيرة مهتزة تعمل معًا كبتّ واحد هادئ|ثلاجة أبرد|عدّ أسرع
+74|Why do people change the locks today already?|Somebody can copy a secret now and open it later|Quantum computers open everything today|The old locks are ugly
+|لماذا نغيّر الأقفال منذ اليوم؟|قد ينسخ أحدهم السر الآن ويفتحه لاحقًا|الحاسوب الكمّي يفتح كل شيء اليوم|لأن الأقفال القديمة قبيحة
+05|What makes a strong password?|Five words chosen by chance|Your name and 123|One password for everything
+|ما الذي يجعل كلمة السر قوية؟|خمس كلمات تختارها الصدفة|اسمك و123|كلمة واحدة لكل الحسابات
+06|A message says: you won, hurry! What do you do?|Open the real app yourself and look|Tap the link quickly|Send your password
+|رسالة تقول: ربحت، أسرع! ماذا تفعل؟|تفتح التطبيق الحقيقي بنفسك وتنظر|تضغط الرابط بسرعة|ترسل كلمة السر
+07|What does the lock in the browser not tell you?|Who is at the other end|That the road is protected|That others cannot read along
+|ما الذي لا يخبرك به القفل في المتصفح؟|من يوجد في الطرف الآخر|أن الطريق محمي|أن الآخرين لا يقرؤون
+22|Which key do you never give away?|The private key|The public key|Both
+|أي مفتاح لا تعطيه لأحد أبدًا؟|المفتاح الخاص|المفتاح العام|كلاهما
+26|Which permission does a flashlight app need?|Not your contacts and not your location|Your contacts|Your location
+|هل يحتاج تطبيق المصباح إلى أذونات كثيرة؟|لا يحتاج أسماء أصدقائك ولا موقعك|يحتاج أسماء أصدقائك|يحتاج موقعك
+79|A voice sounds like your uncle and wants money quickly. What now?|End the call and call him yourself|Send the money|Look more closely at the video
+|صوت يشبه عمك ويطلب المال بسرعة. ماذا تفعل؟|تنهي المكالمة وتتصل به بنفسك|ترسل المال|تنظر إلى الفيديو بدقة أكبر
+86|Why should you install a security update soon?|After the update, others know the hole too|It brings new colours|The phone gets lighter
+|لماذا تثبّت التحديث الأمني بسرعة؟|لأن الآخرين يعرفون الثغرة بعد صدوره|لأنه يجلب ألوانًا جديدة|لأن الهاتف يصبح أخف
+24|The desk is the memory (RAM). What is the drawer?|The storage|The screen|The processor
+|المكتب هو الذاكرة (RAM). فما هو الدُّرج؟|التخزين|الشاشة|المعالج
+73|What is booting?|Small programs wake bigger ones, step by step|Switching off the computer|Cleaning the disk
+|ما هو الإقلاع؟|برامج صغيرة توقظ برامج أكبر، خطوة خطوة|إطفاء الحاسوب|تنظيف القرص
+04|Adam's phone is off. Where does the photo wait?|On a server|In the air|In Sara's camera
+|هاتف آدم مغلق. أين تنتظر الصورة؟|على خادم|في الهواء|في كاميرا سارة
+13|One packet gets lost. What happens?|The phone asks for it again|The whole internet stops|The page is lost for ever
+|ضاعت حزمة واحدة. ماذا يحدث؟|يطلبها الهاتف مرة أخرى|يتوقف الإنترنت كله|تضيع الصفحة إلى الأبد
+61|What runs through a fibre cable?|Flashes of light|Water|Sound
+|ما الذي يجري في كابل الألياف؟|ومضات ضوء|ماء|صوت
+62|Why does Starlink need thousands of satellites?|Each one is soon behind the horizon|They are very slow|Each house needs its own
+|لماذا يحتاج ستارلينك إلى آلاف الأقمار؟|لأن كل قمر يختفي سريعًا خلف الأفق|لأنها بطيئة جدًا|لأن لكل بيت قمرًا
+85|What is a handover?|The call moves from one tower to the next|You give your phone to a friend|The battery is changed
+|ما هو التسليم بين الأبراج؟|تنتقل المكالمة من برج إلى البرج التالي|تعطي هاتفك لصديق|تغيّر البطارية
+84|Why does a weak signal eat the battery?|The phone must "shout" louder|The screen gets brighter|The phone gets heavier
+|لماذا تستهلك الإشارة الضعيفة البطارية؟|لأن الهاتف «يصرخ» بصوت أعلى|لأن الشاشة تصبح أسطع|لأن الهاتف يصبح أثقل
+09|What is an API?|A window where one program asks another|A kind of weather|A big kitchen
+|ما هي واجهة API؟|نافذة يطلب منها برنامج من برنامج آخر|نوع من الطقس|مطبخ كبير
+20|How do you write blue, blue, blue, red, red, blue shorter?|3 blue, 2 red, 1 blue|6 blue|3 red, 3 blue
+|كيف تكتب أزرق، أزرق، أزرق، أحمر، أحمر، أزرق باختصار؟|3 أزرق، 2 أحمر، 1 أزرق|6 أزرق|3 أحمر، 3 أزرق
+25|Binary search works only if the list is...|in order|very short|mixed up
+|البحث الثنائي يعمل فقط إذا كانت القائمة...|مرتّبة|قصيرة جدًا|مخلوطة
+28|Who works out where you are?|Your phone|The satellites|Your friends
+|من يحسب مكانك؟|هاتفك|الأقمار الصناعية|أصدقاؤك
+27|Sense, decide... and what is the third step?|Act|Sleep|Forget
+|يحسّ، يقرّر... وما الخطوة الثالثة؟|يفعل|ينام|ينسى
+10|How did Sara stop the lamp from going on, off, on, off?|On under 200, but off only over 300|She took the lamp away|She made it brighter
+|كيف أوقفت سارة وميض المصباح المتكرر؟|يضيء تحت 200، ولا ينطفئ إلا فوق 300|أزالت المصباح|جعلته أسطع
+64|How should a file name start, so that the files stand in order?|With the date: year, month, day|With the word final|With your name
+|بماذا يبدأ اسم الملف حتى تترتّب الملفات؟|بالتاريخ: السنة ثم الشهر ثم اليوم|بكلمة «الأخير»|باسمك
+68|What comes first when you learn to type?|Correct, then fast|Fast, then correct|Looking at the keys
+|ما الذي يأتي أولًا عند تعلّم الكتابة؟|الدقة ثم السرعة|السرعة ثم الدقة|النظر إلى المفاتيح
+81|What helps you remember after one week?|Close the book and remember|Read it again and again|Colour every line
+|ما الذي يساعدك على التذكر بعد أسبوع؟|أن تغلق الكتاب وتتذكر|أن تقرأه مرة بعد مرة|أن تلوّن كل سطر
+82|How do you find the gap in what you know?|Explain it to somebody|Read faster|Say: easy!
+|كيف تكتشف الجزء الذي لا تفهمه؟|تشرحه لشخص آخر|تقرأ أسرع|تقول: سهل!
+63|What is a stopping point?|You choose the end before you start|The battery is empty|The list has no end
+|ما هي نقطة التوقف؟|تختار النهاية قبل أن تبدأ|تفرغ البطارية|القائمة بلا نهاية
+66|Why does a hot computer get slower?|It slows itself down to stay safe|Heat makes files bigger|The screen gets tired
+|لماذا يبطؤ الحاسوب الساخن؟|يبطّئ نفسه ليبقى آمنًا|الحرارة تكبّر الملفات|الشاشة تتعب
+18|Why is the computer better for 90 clips?|You see all of them at one glance|It is always in your pocket|It films by itself
+|لماذا الحاسوب أفضل لتسعين مقطعًا؟|ترى كل المقاطع بنظرة واحدة|لأنه دائمًا في جيبك|لأنه يصوّر وحده
+71|Lina has a new phone number. Where must Sara write it in a good database?|In one place|In nine places|Nowhere
+|رقم لينا تغيّر. أين تكتبه سارة في قاعدة بيانات جيدة؟|في مكان واحد|في تسعة أماكن|لا تكتبه
+72|What is a transaction?|Everything happens, or nothing happens|Two people share one chair|A slow computer
+|ما هي المعاملة في قاعدة البيانات؟|يحدث كل شيء أو لا يحدث شيء|شخصان على كرسي واحد|حاسوب بطيء
+90|The name looked strange. What was wrong?|It was read with the wrong list|The numbers were lost|The name was too long
+|ظهر الاسم برموز غريبة. ما الخطأ؟|قُرئ بالقائمة الخطأ|ضاعت الأرقام|كان الاسم طويلًا
+87|What is the cloud?|Other people's computers|Water in the sky|A place without electricity
+|ما هي السحابة؟|حواسيب أشخاص آخرين|ماء في السماء|مكان بلا كهرباء
+88|What does load balancing do?|Sends every guest to a free cook|Makes one cook faster|Closes the door
+|ماذا يفعل توزيع الحمل؟|يرسل كل ضيف إلى طاهية متفرغة|يجعل طاهية واحدة أسرع|يغلق الباب
+89|What is inside a software container?|The program and the helpers it needs|Only the name of the program|The whole harbour
+|ماذا يوجد داخل الحاوية؟|البرنامج والأدوات التي يحتاجها|اسم البرنامج فقط|الميناء كله
+91|What does a tracker need, to follow you?|Only to see you again and again|Your name|Your shoes
+|ماذا يحتاج المتعقّب ليتبعك؟|أن يراك مرة بعد مرة فقط|اسمك|حذاءك
+92|What does a private window forget?|What you did, on your own computer|What the school network saw|What the shop knows
+|ماذا تنسى النافذة الخاصة؟|ما فعلته على حاسوبك أنت|ما رأته شبكة المدرسة|ما يعرفه المتجر
+93|What is a backlink?|A link that also leads back|A broken link|A drawer
+|ما هو الرابط العكسي؟|رابط يعيدك أيضًا إلى حيث كتبت|رابط معطّل|دُرج
+94|Which form of a note can almost every program open?|Plain text|A closed app|A paper letter
+|أي شكل من الملاحظات يفتحه كل برنامج تقريبًا؟|النص العادي|تطبيق مغلق|رسالة ورقية
+95|Why keep a second file with layers?|A normal photo presses all layers into one|It is prettier|It is smaller
+|لماذا تحتفظ بملف ثانٍ فيه الطبقات؟|لأن الصورة العادية تدمج كل الطبقات في واحدة|لأنه أجمل|لأنه أصغر
+96|On a layer mask, what does black do?|It hides|It deletes for ever|It shows
+|ماذا يفعل اللون الأسود في قناع الطبقة؟|يخفي|يحذف إلى الأبد|يُظهر
+97|What is a repository?|A storehouse of checked programs|An advertisement|A green button
+98|One letter in the box is changed. What happens to the fingerprint?|It is completely different|It stays the same|It gets longer
+|تغيّر حرف واحد في الصندوق. ماذا يحدث للبصمة؟|تصبح مختلفة تمامًا|تبقى كما هي|تصبح أطول
+99|What can people at the place add, that a picture from above cannot show?|What a house is: a school or a clinic|Where a road is|The colour of the sea
+|ماذا يضيف أهل المكان ولا تظهره صورة من الأعلى؟|ما هو المبنى: مدرسة أم عيادة|أين الطريق|لون البحر
+100|What is co-editing?|Many people write on one page|Everybody sends a new copy|One person writes for all
+|ما هو التحرير المشترك؟|أشخاص كثيرون يكتبون في صفحة واحدة|كل شخص يرسل نسخة جديدة|شخص واحد يكتب عن الجميع
+101|Why does a virus scanner need new pages?|It must know the faces of today|The old pages are full|It likes to read
+102|The scanner says: nothing found. What does that mean?|There may still be something new|You are always safe|The computer is broken
+|يقول الفاحص: لم يُعثر على شيء. ماذا يعني ذلك؟|قد يوجد شيء جديد لا يعرفه|أنت آمن دائمًا|الحاسوب معطّل
+106|What must fit into your computer's memory?|The model, with some room left|The whole internet|The cable
+107|How does Adam keep his photos safe from the helper?|It works on a copy, and it asks first|It works at night|It gets all folders
+103|The lamps are worth 16, 8, 4, 2, 1. How do you show 19?|16, 2 and 1 are on|16 and 4 are on|All are on
+|قيم المصابيح 16 و8 و4 و2 و1. كيف تُظهر 19؟|نضيء 16 و2 و1|نضيء 16 و4|نضيء الكل
+104|Many stop buttons in a bus, and one is enough. Which gate is it?|OR|AND|NOT
+105|In binary, what is one plus one?|10|2|11
+|في النظام الثنائي، كم يساوي واحد زائد واحد؟|10|2|11
+114|Which word comes from the name al-Khwarizmi?|Algorithm|Computer|Chess
+116|What was Ada Lovelace's big idea?|Numbers can stand for anything, even music|Computers must be small|Paper is better
+120|Turing's great idea: what do you write on the strip, too?|The rules themselves|Your name|Only zeros
+|فكرة تورينغ الكبيرة: ماذا نكتب على الشريط أيضًا؟|القواعد نفسها|اسمك|أصفارًا فقط
+117|What does the signal do in frequency hopping?|It jumps from channel to channel|It gets louder|It stays in one place
+112|What does a compiler do?|Turns your words into the language of the machine|Makes the computer smaller|Copies numbers by hand
+119|What is verification?|Two ways lead to one result|Believing the first answer|Working faster
+113|Which question makes software safer?|And what if?|Who cares?|How fast?
+110|What did Linus do with his small system, mistakes and all?|He showed it to others|He hid it|He sold it
+118|Where does the name Python come from?|A comedy group on television|A snake|A city
+111|What did the research centre decide in April 1993?|The web is free for everybody|The web costs money|The web is closed
+115|What does curl do?|It brings and sends data|It draws pictures|It cuts hair
+|ماذا يفعل curl؟|يجلب البيانات ويرسلها|يرسم الصور|يقصّ الشعر

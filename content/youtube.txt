@@ -1,0 +1,3 @@
+# After you upload a film, add one line: film number | en or ar | YouTube link
+# Example:  05 | en | https://youtu.be/XXXXXXXXXXX
+# Then run:  python3 build.py
